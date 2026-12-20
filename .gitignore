@@ -1,0 +1,8 @@
+# Confidential load data must never be committed
+data/private/*
+!data/private/README.md
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
