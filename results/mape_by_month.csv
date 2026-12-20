@@ -1,0 +1,5 @@
+local_time,Weather + calendar only,"Day-ahead (lags 24 h, 168 h)","Hour-ahead (lags 1 h, 24 h, 168 h)"
+Jan 2020,10.49,4.51,2.99
+Feb 2020,6.84,2.96,2.19
+Mar 2020,9.44,6.32,2.6
+Apr 2020,8.14,4.9,2.59

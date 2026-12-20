@@ -1,0 +1,7 @@
+Setup,Model,MAE (MW),RMSE (MW),MAPE (%)
+Weather + calendar only,Random Forest,888.97,1142.03,8.76
+Weather + calendar only,Gradient Boosting,902.22,1137.36,8.89
+"Day-ahead (lags 24 h, 168 h)",Random Forest,466.52,650.84,4.7
+"Day-ahead (lags 24 h, 168 h)",Gradient Boosting,455.47,627.08,4.61
+"Hour-ahead (lags 1 h, 24 h, 168 h)",Random Forest,264.0,357.83,2.6
+"Hour-ahead (lags 1 h, 24 h, 168 h)",Gradient Boosting,253.43,344.87,2.52
